@@ -1,4 +1,4 @@
-🍕 Domino's Pizza Sales Analysis Dashboard
+# 🍕 Domino's Pizza Sales Analysis Dashboard
 
 📊 Project Overview
 
