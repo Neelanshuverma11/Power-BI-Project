@@ -1,6 +1,6 @@
-🍕 Domino's Pizza Sales Analysis Dashboard
+🍕 # Domino's Pizza Sales Analysis Dashboard
 
-📊 Project Overview
+📊 ## Project Overview
 
 This Power BI project analyzes Domino's Pizza sales data to understand business performance, sales trends, product performance, and payment distribution through an interactive dashboard.
 
