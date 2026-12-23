@@ -1,16 +1,16 @@
 # 🍕 Domino's Pizza Sales Analysis Dashboard
 
-📊 Project Overview
+## 📊 Project Overview
 
 This Power BI project analyzes Domino's Pizza sales data to understand business performance, sales trends, product performance, and payment distribution through an interactive dashboard.
 
-🎯 Key Performance Indicators (KPIs)
+## 🎯 Key Performance Indicators (KPIs)
 
 - Total Sales: 1M
 - Total Orders: 1.2K
 - Total Quantity: 4K
 
-📈 Dashboard Insights
+## 📈 Dashboard Insights
 
 - Total Sales by Category
 - Payment Method Distribution
@@ -20,14 +20,14 @@ This Power BI project analyzes Domino's Pizza sales data to understand business 
 - Store-Wise Sales Performance
 - Interactive Date Range Filter
 
-🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
 - DAX
 - Microsoft Excel
 
-🎯 Project Objective
+## 🎯 Project Objective
 
 To convert raw sales data into meaningful business insights and help understand sales performance, customer payment preferences, popular products, and regional sales distribution.
 
