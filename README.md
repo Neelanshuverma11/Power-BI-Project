@@ -9,7 +9,7 @@ meaningful business insights.
 
 ## 📁 Projects
 
-### 1. Datur Dashboard
+### 1. Dabur Dashboard
 - Power BI Dashboard
 - Data Analysis and Visualisation
 - Interactive Reports
